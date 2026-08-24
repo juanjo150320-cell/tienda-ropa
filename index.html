@@ -14,7 +14,7 @@
       <a href="#">Inicio</a>
       <a href="#catalogo">Catálogo</a>
       <a href="#">Contacto</a>
-      <span class="carrito">🛒 <span id="contador-carrito">0</span></span>
+      <span class="carrito" onclick="mostrarCarrito()">🛒 <span id="contador-carrito">0</span></span>
     </nav>
   </header>
 
@@ -51,6 +51,16 @@
   <footer class="footer">
     <p>&copy; 2026 ModaStyle. Todos los derechos reservados.</p>
   </footer>
+
+<div id="modal-carrito" class="modal-carrito oculto">
+  <div class="modal-contenido">
+    <h2>Tu Carrito</h2>
+    <ul id="lista-carrito"></ul>
+    <p id="total-carrito"></p>
+    <button onclick="finalizarCompra()">Finalizar compra</button>
+    <button onclick="cerrarCarrito()">Cerrar</button>
+  </div>
+</div>
 
   <script src="js/app.js"></script>
 </body>
