@@ -14,6 +14,7 @@
       <a href="#">Inicio</a>
       <a href="#catalogo">Catálogo</a>
       <a href="#">Contacto</a>
+      <span class="carrito">🛒 <span id="contador-carrito">0</span></span>
     </nav>
   </header>
 
@@ -27,22 +28,22 @@
       <div class="producto">
        <img src="img/camisa.webp" alt="Camisa">
         <h3>Camisa Casual</h3>
-        <p>$25.000</p>
-        <button>Agregar al carrito</button>
+        <p>$85.000</p>
+        <button onclick="agregarAlCarrito('Camisa Casual', 85000)">Agregar al carrito</button>
       </div>
 
       <div class="producto">
         <img src="img/pantalon.png" alt="Pantalón">
         <h3>Pantalón Jean</h3>
-        <p>$45.000</p>
-        <button>Agregar al carrito</button>
+        <p>$115.000</p>
+        <button onclick="agregarAlCarrito('Pantalón Jean', 115000)">Agregar al carrito</button>
       </div>
 
       <div class="producto">
        <img src="img/chaqueta.png" alt="Chaqueta">
         <h3>Chaqueta</h3>
-        <p>$80.000</p>
-        <button>Agregar al carrito</button>
+        <p>$165.000</p>
+        <button onclick="agregarAlCarrito('Chaqueta', 165000)">Agregar al carrito</button>
       </div>
     </section>
   </main>
