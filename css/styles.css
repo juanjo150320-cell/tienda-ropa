@@ -60,3 +60,17 @@
   padding: 15px;
   margin-top: 40px;
 }
+
+.bienvenida {
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+
+.bienvenida h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.bienvenida p {
+  color: #555;
+}
